@@ -14,6 +14,6 @@
 
 ### About me:
 
-- 💻 Software Engineer at [@TCS](https://www.tcs.com/)
+- 💻 Data Engineer at [@TCS](https://www.tcs.com/)
 - 💬 Feel free to contact me at [hhshah032@gmail.com](mailto:hhshah032@gmail.com)
 - 😄 Pronouns: He/Him
