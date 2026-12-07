@@ -14,6 +14,6 @@
 
 ### About me:
 
-- 💻 Data Engineer at [@TCS](https://www.tcs.com/)
+- 💻 Senior Data Engineer at [@Koantek](https://www.koantek.com/)
 - 💬 Feel free to contact me at [hhshah032@gmail.com](mailto:hhshah032@gmail.com)
 - 😄 Pronouns: He/Him
